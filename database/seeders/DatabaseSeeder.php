@@ -251,5 +251,7 @@ Staff: kitchen and delivery updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
